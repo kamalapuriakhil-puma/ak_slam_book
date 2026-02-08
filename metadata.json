@@ -1,0 +1,5 @@
+{
+  "name": "Digital Slam Book",
+  "description": "A nostalgic digital slam book where friends can record their memories, favorites, and secrets. Features an AI-powered 'Friendship Vibe' generator using Gemini to analyze entries.",
+  "requestFramePermissions": []
+}
